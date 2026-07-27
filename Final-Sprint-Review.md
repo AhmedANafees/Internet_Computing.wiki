@@ -4,11 +4,12 @@ _July 26, 2026_
 A review of the final sprint against the plan set on July 19, and assignment of the work still outstanding before submission.
 
 ## What we accomplished
-All four board items carried into this sprint were finished, verified against their acceptance criteria, and closed:
+Three of the board items carried into this sprint were finished, verified against their acceptance criteria, and closed:
 - Auth flow and protected route prompts (US-01, issue #4).
 - Timetable conflict detection (US-06, US-16, US-18, issue #9).
 - Admin course and term management (US-13, US-14, issue #7), merged through the admin conflict resolution pull request.
-- Eligibility and availability filtering (US-17, US-19, issue #16).
+
+Issue #16 (eligibility and availability filtering, US-17 and US-19) was also closed during this sprint, but it was closed as out of scope rather than delivered. The catalog filters cover faculty, level, subject, campus, delivery mode, and day; filtering by prerequisite eligibility or by seat availability was not built. It is recorded as remaining work in the testing summary report and in the retrospective.
 
 The bug cleanup pass also landed. The fixes covered the registration service and enrollment controller, the student repository, the course summary card and course registration page, the timetable after a drop or swap, and response handling in the front-end course service.
 
