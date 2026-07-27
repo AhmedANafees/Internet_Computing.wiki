@@ -22,13 +22,17 @@ Defects raised in the meeting, to be fixed alongside the above:
 - Front-end course service: inconsistent handling of back-end API responses.
 
 ## Documentation assignments
-- Nick Kunde-Lenny: back-end documentation, covering the API reference, database schema, and registration and conflict logic.
-- Matthew Kondratowicz: controller and routing documentation, plus the setup and run instructions.
-- Ahmed Nafees: integration and repository documentation, and assembling the final submission folder.
-- Alex Near and Ryan Chisholm: front-end screen documentation for login, dashboard, course registration, and timetable.
-- Naram Yashooa: component level documentation for shared front-end components.
-- Ayush Gogne, Isabel Katai, and Manha Malik: updated wireframes and the UI and UX write-up, reflecting the screens as built rather than as originally designed.
-- Everyone: a short contributions summary for the final README, in the same format used for Milestone 2.
+We worked from the Milestone 3 deliverable list and assigned an owner to each item so nothing is left unclaimed:
+- Testing summary report (2 to 5 pages, PDF), covering the test plan, per-case results, and honest known limitations. Nick Kunde-Lenny owns the back-end test cases and the report itself; Alex Near and Ryan Chisholm supply front-end test cases for the screens they built. If we submit automated tests, the report has to explain how to run them.
+- Deployment and execution instructions in the README, verified from a clean machine rather than from a working checkout. Matthew Kondratowicz owns this, along with the controller and routing documentation.
+- Final Kanban snapshot showing completed work and anything still outstanding. Nick Kunde-Lenny to capture it once the board settles.
+- Final wiki reflection covering term progress, major decisions, and contribution evidence. Nick Kunde-Lenny to write it up from the existing entries and the pull-request history.
+- Demo video, capped at 10 minutes: project goal and target users, architecture overview, an end-to-end feature walkthrough, one testing highlight, then limitations and next steps. Ahmed Nafees to record and narrate, with Naram Yashooa scripting the walkthrough order.
+- Presentation slides, or a one-page visual overview of architecture, features, and responsibilities. Ayush Gogne, Isabel Katai, and Manha Malik, reusing the updated wireframes.
+- Updated wireframes reflecting the screens as built rather than as originally designed. Ayush Gogne, Isabel Katai, and Manha Malik.
+- Back-end API and schema documentation. Nick Kunde-Lenny.
+- Repository and integration documentation, plus assembling the final submission folder. Ahmed Nafees.
+- Everyone: a short contributions summary, in the same format used for Milestone 2, to feed both the README and the wiki reflection.
 
 ## Decisions
 - Feature freeze for the rest of the project. Could have items stay in the backlog and are documented as future work.
