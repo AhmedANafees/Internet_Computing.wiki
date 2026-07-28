@@ -12,8 +12,9 @@ Planning notes for the final sprint. With the core registration workflow already
 Open board items to finish and verify:
 - Auth flow and protected route prompts (US-01, issue #4), including redirect behaviour on every protected route.
 - Timetable conflict detection (US-06, US-16, US-18, issue #9), with conflict highlighting checked against the registered course set.
-- Admin course and term management (US-13, US-14, issue #7), finishing the admin screens against the real endpoints.
 - Eligibility and availability filtering (US-17, US-19, issue #16), covering prerequisite and seat availability filters in the catalog.
+
+Admin course and term management (US-13, US-14) also needs finishing against the real endpoints. Its issue, #7, was closed back on June 29 during Milestone 2, so the remaining work is tracked through pull requests rather than through the board.
 
 Defects raised in the meeting, to be fixed alongside the above:
 - Registration and enrollment edge cases: drop and swap leaving stale enrollment state, plus validation gaps in the registration service.
